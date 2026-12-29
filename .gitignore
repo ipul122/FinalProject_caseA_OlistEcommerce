@@ -1,0 +1,14 @@
+# raw CSV files, they are big
+dataset/
+
+# secret files
+.env
+
+# files created by python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# files created by mac
+.DS_Store
