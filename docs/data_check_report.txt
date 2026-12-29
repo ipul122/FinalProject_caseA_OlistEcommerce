@@ -1,0 +1,151 @@
+
+== Table orders: 99441 rows ==
+- order_id (TEXT), empty: 0
+- customer_id (TEXT), empty: 0
+- order_status (TEXT), empty: 0
+- order_purchase_timestamp (TEXT), empty: 0
+- order_delivered_customer_date (TEXT), empty: 2965
+- order_estimated_delivery_date (TEXT), empty: 0
+
+== Table order_items: 112650 rows ==
+- order_id (TEXT), empty: 0
+- order_item_id (INTEGER), empty: 0
+- product_id (TEXT), empty: 0
+- seller_id (TEXT), empty: 0
+- price (REAL), empty: 0
+- freight_value (REAL), empty: 0
+
+== Table order_payments: 103886 rows ==
+- order_id (TEXT), empty: 0
+- payment_sequential (INTEGER), empty: 0
+- payment_type (TEXT), empty: 0
+- payment_installments (INTEGER), empty: 0
+- payment_value (REAL), empty: 0
+
+== Table order_reviews: 99224 rows ==
+- review_id (TEXT), empty: 0
+- order_id (TEXT), empty: 0
+- review_score (INTEGER), empty: 0
+- review_comment_title (TEXT), empty: 87656
+- review_comment_message (TEXT), empty: 58247
+- review_creation_date (TEXT), empty: 0
+
+== Table products: 32951 rows ==
+- product_id (TEXT), empty: 0
+- product_category_name (TEXT), empty: 610
+- product_photos_qty (INTEGER), empty: 610
+- product_weight_g (INTEGER), empty: 2
+- product_length_cm (INTEGER), empty: 2
+- product_height_cm (INTEGER), empty: 2
+- product_width_cm (INTEGER), empty: 2
+
+== Table sellers: 3095 rows ==
+- seller_id (TEXT), empty: 0
+- seller_city (TEXT), empty: 0
+- seller_state (TEXT), empty: 0
+
+== Table customers: 99441 rows ==
+- customer_id (TEXT), empty: 0
+- customer_city (TEXT), empty: 0
+- customer_state (TEXT), empty: 0
+
+== Table category_translation: 71 rows ==
+- product_category_name (TEXT), empty: 0
+- product_category_name_english (TEXT), empty: 0
+
+== Order status ==
+delivered | 96478
+shipped | 1107
+canceled | 625
+unavailable | 609
+invoiced | 314
+processing | 301
+created | 5
+approved | 2
+
+== Payment types ==
+credit_card | 76795
+boleto | 19784
+voucher | 5775
+debit_card | 1529
+not_defined | 3
+
+== Review scores ==
+1 | 11424
+2 | 3151
+3 | 8179
+4 | 19142
+5 | 57328
+
+== First and last order date ==
+2016-09-04 21:15:19 | 2018-10-17 17:30:18
+
+== Lowest, highest, and average price ==
+0.85 | 6735.0 | 120.65
+
+== Longest review comment (characters) ==
+208
+
+== Products without a category ==
+610
+
+== Categories without an English translation ==
+pc_gamer
+portateis_cozinha_e_preparadores_de_alimentos
+
+== Orders without items ==
+775
+
+== Orders without a review ==
+768
+
+== Rows with a repeated review_id ==
+814
+
+== Orders with more than 1 review ==
+547
+
+== Orders with more than 1 payment ==
+2961
+
+== Delivered orders without a delivery date ==
+8
+
+== Seller city spellings that contain paulo ==
+carapicuiba / sao paulo | 1
+jacarei / sao paulo | 1
+maua/sao paulo | 1
+paulo lopes | 2
+ribeirao preto / sao paulo | 1
+santo andre/sao paulo | 1
+sao  paulo | 1
+sao paulo | 694
+sao paulo - sp | 3
+sao paulo / sao paulo | 1
+sao paulo sp | 1
+sao paulop | 1
+são paulo | 1
+
+== Strange seller city names (with numbers or slashes) ==
+auriflama/sp
+sao paulo / sao paulo
+04482255
+cariacica / es
+sbc/sp
+santo andre/sao paulo
+sp / sp
+maua/sao paulo
+mogi das cruzes / sp
+barbacena/ minas gerais
+rio de janeiro / rio de janeiro
+pinhais/pr
+ribeirao preto / sao paulo
+carapicuiba / sao paulo
+sao sebastiao da grama/sp
+jacarei / sao paulo
+
+== Correct total sales ==
+13591643.7
+
+== Total sales after joining with payments (wrong, some rows count twice) ==
+14209115.34
