@@ -1,5 +1,4 @@
-# My first LangChain agent, it has no tools yet
-# How to run (from the agent_app folder): poetry run python agent.py
+# HAS NO TOOLS YET
 
 import os
 from pathlib import Path
